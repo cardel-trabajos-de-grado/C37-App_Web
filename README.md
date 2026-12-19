@@ -13,6 +13,7 @@ Prototipo académico de aplicación web que clasifica textos en español según 
 | Año | 2023 |
 | Repositorios del trabajo | [C37-App_Web](https://github.com/cardel-trabajos-de-grado/C37-App_Web): aplicación web completa, cliente y servidor |
 | Repositorio original | https://github.com/Edwinburgos99/App_Web |
+| Página del trabajo | https://cardel.github.io/trabajos/c37.html |
 
 Perfiles de los autores: [Roberto Carlos Mendoza Giraldo](https://linkedin.com/in/carlosmendozagiraldo) y [Edwin Burgos Piraquive](https://linkedin.com/in/edwin-burgos-piraquive-559ab7237).
 
